@@ -10,3 +10,5 @@
 - [ ] Run clean install, CLI demo, server auth test, negative test fixtures and release packaging verification.
 - [ ] Document unsupported capabilities and avoid universal claims.
 - [ ] Obtain human approval before publishing repository or package.
+
+Track work in JIRA project `OSC` only. Comment the `OSC` issue after merge or release. Transition to Done only when acceptance is true. Do not use ClickUp.
